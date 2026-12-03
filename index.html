@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Onur Oto Çekici | 7/24 Yol Yardım ve Kurtarma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .pulse-btn {
+            animation: pulse-ring 2s infinite;
+        }
+        @keyframes pulse-ring {
+            0% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(234, 179, 8, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(234, 179, 8, 0); }
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-white antialiased">
+
+    <!-- ÜST BİLGİ BARI -->
+    <div class="bg-yellow-500 text-slate-950 py-2 px-4 text-sm font-bold">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-between items-center gap-2">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-clock"></i>
+                <span id="top-badge">7/24 KESİNTİSİZ ACİL YOL YARDIM</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a id="top-phone-link" href="tel:+905418861301" class="hover:underline flex items-center gap-1">
+                    <i class="fa-solid fa-phone"></i>
+                    <span id="display-phone-top">0541 886 1301</span>
+                </a>
+                <a id="top-ig-link" href="#" target="_blank" class="hidden hover:opacity-80 items-center gap-1">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span id="display-ig-name">@onurotocekici</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-40 bg-slate-900/95 backdrop-blur border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-3">
+                <div class="bg-yellow-500 text-slate-950 p-2.5 rounded-xl font-black text-xl">
+                    <i class="fa-solid fa-truck-pickup"></i>
+                </div>
+                <div>
+                    <span id="brand-name" class="text-xl font-black tracking-tight block leading-none">ONUR OTO ÇEKİCİ</span>
+                    <span class="text-xs text-yellow-500 font-semibold tracking-wider">HIZLI & GÜVENİLİR KURTARMA</span>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-300">
+                <a href="#hizmetler" class="hover:text-yellow-400 transition">Hizmetlerimiz</a>
+                <a href="#galeri" class="hover:text-yellow-400 transition">Araçlarımız & Galeri</a>
+                <a href="#iletisim" class="hover:text-yellow-400 transition">İletişim</a>
+            </div>
+            <a id="nav-call-btn" href="tel:+905418861301" class="bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-extrabold px-4 py-2.5 rounded-xl text-sm transition flex items-center gap-2">
+                <i class="fa-solid fa-phone-volume"></i>
+                <span>HEMEN ARA</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO BÖLÜMÜ -->
+    <header class="relative overflow-hidden py-16 md:py-24 border-b border-slate-800">
+        <div class="absolute inset-0 z-0">
+            <img id="hero-bg-img" src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80" alt="Oto Çekici" class="w-full h-full object-cover opacity-25">
+            <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/80 to-slate-950/60"></div>
+        </div>
+
+        <div class="relative z-10 max-w-6xl mx-auto px-4 grid md:grid-cols-12 gap-10 items-center">
+            <div class="md:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 px-3 py-1.5 rounded-full text-xs font-bold">
+                    <span class="w-2 h-2 rounded-full bg-green-400 animate-ping"></span>
+                    ŞU AN AKTİF - EN YAKIN ÇEKİCİ YÖNLENDİRİLİYOR
+                </div>
+                <h1 id="hero-title" class="text-4xl md:text-6xl font-black leading-tight">
+                    Yolda mı Kaldınız? <span class="text-yellow-500">Dakikalar İçinde</span> Yanınızdayız!
+                </h1>
+                <p id="hero-subtitle" class="text-slate-300 text-lg md:text-xl leading-relaxed">
+                    Şehir içi ve şehirler arası oto kurtarma, kaza sonrası çekici ve acil yol yardım hizmetlerinde sigortalı, güvenilir ve hızlı çözüm ortağınız.
+                </p>
+
+                <!-- HIZLI İLETİŞİM BUTONLARI -->
+                <div class="flex flex-col sm:flex-row gap-4 pt-2">
+                    <a id="hero-call-btn" href="tel:+905418861301" class="pulse-btn bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-black px-7 py-4 rounded-2xl text-lg flex items-center justify-center gap-3 transition">
+                        <i class="fa-solid fa-phone-volume text-xl"></i>
+                        <div class="text-left">
+                            <span class="block text-xs font-bold opacity-80">7/24 ACİL ÇAĞRI HATTI</span>
+                            <span id="display-phone-hero">0541 886 1301</span>
+                        </div>
+                    </a>
+
+                    <a id="hero-wa-btn" href="https://wa.me/905418861301?text=Merhaba%2C%20oto%20%C3%A7ekici%20hizmetine%20ihtiyac%C4%B1m%20var.%20Konum%20payla%C5%9Fabilirim." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white font-black px-7 py-4 rounded-2xl text-lg flex items-center justify-center gap-3 transition">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i>
+                        <div class="text-left">
+                            <span class="block text-xs font-semibold opacity-90">WHATSAPP HIZLI KONUM</span>
+                            <span>KONUM GÖNDER</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- SAĞ TARAF ÖNE ÇIKAN GÖRSEL KARTI -->
+            <div class="md:col-span-5">
+                <div class="bg-slate-900 border border-slate-800 p-3 rounded-3xl shadow-2xl">
+                    <img id="hero-card-img" src="https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&q=80" alt="Onur Oto Çekici" class="w-full h-72 md:h-80 object-cover rounded-2xl">
+                    <div class="p-4 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-white" id="card-caption">Kaskolu & Sigortalı Taşıma</p>
+                            <p class="text-xs text-slate-400">Her marka ve model binek / hafif ticari araç</p>
+                        </div>
+                        <span class="bg-yellow-500/20 text-yellow-400 text-xs font-bold px-3 py-1 rounded-lg">7/24 AKTİF</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HİZMETLERİMİZ -->
+    <section id="hizmetler" class="py-16 max-w-6xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="text-yellow-500 font-bold text-sm tracking-widest uppercase">Neler Yapıyoruz?</span>
+            <h2 class="text-3xl md:text-4xl font-black mt-2">Profesyonel Yol Yardım Hizmetlerimiz</h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-yellow-500/50 transition">
+                <div class="w-12 h-12 bg-yellow-500/10 text-yellow-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-truck-ramp-box"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Acil Oto Kurtarma</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Arıza veya kaza durumlarında aracınıza zarar vermeden modern kayar kasa araçlarımızla güvenli nakliye sağlıyoruz.</p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-yellow-500/50 transition">
+                <div class="w-12 h-12 bg-yellow-500/10 text-yellow-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-route"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Şehir İçi & Şehirler Arası</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Sadece bulunduğunuz bölgede değil, Türkiye'nin dört bir yanına çoklu veya tekli güvenli araç transferi gerçekleştiriyoruz.</p>
+            </div>
+
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl hover:border-yellow-500/50 transition">
+                <div class="w-12 h-12 bg-yellow-500/10 text-yellow-500 rounded-xl flex items-center justify-center text-2xl mb-4">
+                    <i class="fa-solid fa-car-battery"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Yerinde Yol Yardım</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Akü takviye, lastik değişimi ve yakıt bitmesi gibi durumlarda çekiciye gerek kalmadan hızlı müdahale desteği sunuyoruz.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERİ BÖLÜMÜ -->
+    <section id="galeri" class="py-16 bg-slate-900/50 border-y border-slate-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-4">
+                <div>
+                    <span class="text-yellow-500 font-bold text-sm tracking-widest uppercase">Çalışmalarımız</span>
+                    <h2 class="text-3xl md:text-4xl font-black mt-2">Araç Filomuz & Kurtarma Kareleri</h2>
+                </div>
+                <p class="text-slate-400 text-sm">7/24 sahada aktif görev yapan ekipmanlarımız</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="group overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <img id="gallery-img-1" src="https://images.unsplash.com/photo-1562519819-016930ada31b?auto=format&fit=crop&w=800&q=80" alt="Galeri 1" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="group overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <img id="gallery-img-2" src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80" alt="Galeri 2" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <div class="group overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+                    <img id="gallery-img-3" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Galeri 3" class="w-full h-64 object-cover group-hover:scale-105 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM VE WHATSAPP HIZLI MESAJ FORMU -->
+    <section id="iletisim" class="py-16 max-w-6xl mx-auto px-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 md:p-12 grid md:grid-cols-2 gap-10 items-center">
+            <div class="space-y-6">
+                <span class="text-yellow-500 font-bold text-sm uppercase tracking-wider">7/24 Bize Ulaşın</span>
+                <h2 class="text-3xl md:text-4xl font-black">Anında Fiyat Alın veya Çekici Çağırın</h2>
+                <p class="text-slate-400">Bulunduğunuz konumu ve aracınızın durumunu WhatsApp üzerinden tek tıkla iletin, size en yakın çekicimizi hemen yönlendirelim.</p>
+
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-yellow-500/10 text-yellow-500 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400">Telefon & Acil Hat</p>
+                            <a id="contact-phone-link" href="tel:+905418861301" class="text-lg font-bold hover:text-yellow-400">
+                                <span id="display-phone-contact">0541 886 1301</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div id="contact-ig-box" class="hidden flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-pink-500/10 text-pink-500 flex items-center justify-center text-xl">
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-400">Instagram Hesabımız</p>
+                            <a id="contact-ig-link" href="#" target="_blank" class="text-lg font-bold hover:text-pink-400">
+                                <span id="display-ig-contact">@onurotocekici</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WHATSAPP DİREKT MESAJ OLUŞTURUCU -->
+            <div class="bg-slate-950 border border-slate-800 p-6 rounded-2xl space-y-4">
+                <h3 class="font-bold text-lg flex items-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-emerald-500 text-xl"></i>
+                    WhatsApp Hızlı Talep Formu
+                </h3>
+                <div>
+                    <label class="text-xs text-slate-400 block mb-1">Adınız Soyadınız</label>
+                    <input type="text" id="wa-customer-name" placeholder="Örn: Ahmet Yılmaz" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-yellow-500">
+                </div>
+                <div>
+                    <label class="text-xs text-slate-400 block mb-1">Araç Modeli & Durumu</label>
+                    <input type="text" id="wa-car-info" placeholder="Örn: Renault Megane - Çalışmıyor" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-yellow-500">
+                </div>
+                <div>
+                    <label class="text-xs text-slate-400 block mb-1">Bulunduğunuz Bölge / Semt</label>
+                    <input type="text" id="wa-location-text" placeholder="Örn: Merkez Sanayi Civarı" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-yellow-500">
+                </div>
+                <button onclick="sendCustomWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 rounded-xl transition flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    WhatsApp ile Gönder
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-800 py-8 text-center text-slate-500 text-sm">
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>© <span id="year"></span> <strong id="footer-brand" class="text-slate-300">Onur Oto Çekici</strong>. Tüm hakları saklıdır.</p>
+            <div class="flex items-center gap-4">
+                <a id="footer-ig-link" href="#" target="_blank" class="hidden text-slate-400 hover:text-white flex items-center gap-1">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span id="footer-ig-text">Instagram</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- YÜZEN SABİT BUTONLAR (MOBİL & MASAÜSTÜ) -->
+    <div class="fixed bottom-5 right-5 z-40 flex flex-col gap-3">
+        <a id="float-wa-btn" href="https://wa.me/905418861301?text=Merhaba%2C%20acil%20%C3%A7ekici%20deste%C4%9Fi%20istiyorum." target="_blank" title="WhatsApp ile Yazın" class="w-14 h-14 bg-emerald-500 hover:bg-emerald-400 text-white rounded-full shadow-lg flex items-center justify-center text-3xl transition transform hover:scale-110">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a id="float-call-btn" href="tel:+905418861301" title="Hemen Ara" class="w-14 h-14 bg-yellow-500 hover:bg-yellow-400 text-slate-950 rounded-full shadow-lg flex items-center justify-center text-2xl transition transform hover:scale-110">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- GİZLİ YÖNETİM PANELİ (#deva YAZILINCA AÇILIR)                          -->
+    <!-- ===================================================================== -->
+    <div id="deva-admin-modal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm overflow-y-auto p-4">
+        <div class="max-w-3xl mx-auto bg-slate-900 border border-yellow-500/40 rounded-3xl p-6 md:p-8 my-8 shadow-2xl">
+            <div class="flex justify-between items-center border-b border-slate-800 pb-4 mb-6">
+                <div>
+                    <span class="bg-yellow-500 text-slate-950 text-xs font-black px-2.5 py-1 rounded">YÖNETİM MODU (#deva)</span>
+                    <h2 class="text-2xl font-black mt-1">Onur Oto Çekici - Site Ayarları</h2>
+                </div>
+                <button onclick="closeAdminPanel()" class="w-10 h-10 rounded-full bg-slate-800 hover:bg-red-500/20 hover:text-red-400 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="space-y-6">
+                <!-- GENEL BİLGİLER & İLETİŞİM -->
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1">Firma Adı</label>
+                        <input type="text" id="admin-brand" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-400 mb-1">Telefon & WhatsApp Numarası</label>
+                        <input type="text" id="admin-phone" placeholder="0541 886 1301" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-2.5 text-sm">
+                    </div>
+                </div>
+
+                <!-- SOSYAL MEDYA (INSTAGRAM) -->
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800 space-y-3">
+                    <h3 class="font-bold text-sm text-pink-400 flex items-center gap-2">
+                        <i class="fa-brands fa-instagram"></i> Instagram Ayarları (Boş bırakılırsa sitede gizlenir)
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Instagram Kullanıcı Adı</label>
+                            <input type="text" id="admin-ig-name" placeholder="Örn: @onurotocekici" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs text-slate-400 mb-1">Instagram Profil URL</label>
+                            <input type="url" id="admin-ig-url" placeholder="https://instagram.com/onurotocekici" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5 text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMGBB API ANAHTARI -->
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800">
+                    <label class="block text-xs font-bold text-yellow-400 mb-1">ImgBB API Key (Fotoğraf Yüklemek İçin)</label>
+                    <input type="text" id="admin-imgbb-key" placeholder="ImgBB API anahtarınızı buraya yapıştırın" class="w-full bg-slate-900 border border-slate-800 rounded-xl px-4 py-2.5 text-sm">
+                    <p class="text-[11px] text-slate-500 mt-1">api.imgbb.com adresinden aldığınız API anahtarını girin. Kaydedildiğinde veritabanında saklanır.</p>
+                </div>
+
+                <!-- GÖRSEL YÖNETİMİ (IMGBB YÜKLEME) -->
+                <div class="space-y-4">
+                    <h3 class="font-bold text-sm text-yellow-400">Site Görselleri (Bilgisayardan / Telefondan Seçip Yükle)</h3>
+
+                    <!-- Görsel 1: Hero Arka Plan -->
+                    <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex flex-col sm:flex-row items-center gap-4">
+                        <img id="preview-hero-bg" src="" class="w-20 h-16 object-cover rounded-lg bg-slate-800">
+                        <div class="flex-1 w-full">
+                            <p class="text-xs font-bold mb-1">1. Üst Arka Plan Görseli</p>
+                            <input type="text" id="url-hero-bg" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs mb-2" placeholder="Görsel URL">
+                            <input type="file" accept="image/*" onchange="uploadToImgBB(this, 'url-hero-bg', 'preview-hero-bg')" class="text-xs text-slate-400 file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:bg-yellow-500 file:text-slate-950 file:font-bold cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Görsel 2: Sağ Kart Görseli -->
+                    <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex flex-col sm:flex-row items-center gap-4">
+                        <img id="preview-hero-card" src="" class="w-20 h-16 object-cover rounded-lg bg-slate-800">
+                        <div class="flex-1 w-full">
+                            <p class="text-xs font-bold mb-1">2. Vitrin Ana Çekici Görseli</p>
+                            <input type="text" id="url-hero-card" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs mb-2" placeholder="Görsel URL">
+                            <input type="file" accept="image/*" onchange="uploadToImgBB(this, 'url-hero-card', 'preview-hero-card')" class="text-xs text-slate-400 file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:bg-yellow-500 file:text-slate-950 file:font-bold cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Görsel 3: Galeri 1 -->
+                    <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex flex-col sm:flex-row items-center gap-4">
+                        <img id="preview-gal-1" src="" class="w-20 h-16 object-cover rounded-lg bg-slate-800">
+                        <div class="flex-1 w-full">
+                            <p class="text-xs font-bold mb-1">3. Galeri Fotoğrafı 1</p>
+                            <input type="text" id="url-gal-1" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs mb-2" placeholder="Görsel URL">
+                            <input type="file" accept="image/*" onchange="uploadToImgBB(this, 'url-gal-1', 'preview-gal-1')" class="text-xs text-slate-400 file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:bg-yellow-500 file:text-slate-950 file:font-bold cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Görsel 4: Galeri 2 -->
+                    <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex flex-col sm:flex-row items-center gap-4">
+                        <img id="preview-gal-2" src="" class="w-20 h-16 object-cover rounded-lg bg-slate-800">
+                        <div class="flex-1 w-full">
+                            <p class="text-xs font-bold mb-1">4. Galeri Fotoğrafı 2</p>
+                            <input type="text" id="url-gal-2" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs mb-2" placeholder="Görsel URL">
+                            <input type="file" accept="image/*" onchange="uploadToImgBB(this, 'url-gal-2', 'preview-gal-2')" class="text-xs text-slate-400 file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:bg-yellow-500 file:text-slate-950 file:font-bold cursor-pointer">
+                        </div>
+                    </div>
+
+                    <!-- Görsel 5: Galeri 3 -->
+                    <div class="bg-slate-950 p-3 rounded-xl border border-slate-800 flex flex-col sm:flex-row items-center gap-4">
+                        <img id="preview-gal-3" src="" class="w-20 h-16 object-cover rounded-lg bg-slate-800">
+                        <div class="flex-1 w-full">
+                            <p class="text-xs font-bold mb-1">5. Galeri Fotoğrafı 3</p>
+                            <input type="text" id="url-gal-3" class="w-full bg-slate-900 border border-slate-800 rounded-lg px-3 py-1.5 text-xs mb-2" placeholder="Görsel URL">
+                            <input type="file" accept="image/*" onchange="uploadToImgBB(this, 'url-gal-3', 'preview-gal-3')" class="text-xs text-slate-400 file:mr-3 file:py-1 file:px-3 file:rounded-lg file:border-0 file:bg-yellow-500 file:text-slate-950 file:font-bold cursor-pointer">
+                        </div>
+                    </div>
+                </div>
+
+                <div id="admin-status" class="text-sm font-bold text-center text-yellow-400"></div>
+
+                <div class="flex gap-3 pt-2">
+                    <button onclick="saveSiteSettings()" id="save-btn" class="flex-1 bg-yellow-500 hover:bg-yellow-400 text-slate-950 font-black py-3.5 rounded-xl transition">
+                        DEĞİŞİKLİKLERİ KAYDET VE YAYINLA
+                    </button>
+                    <button onclick="closeAdminPanel()" class="bg-slate-800 hover:bg-slate-700 text-white font-bold px-6 py-3.5 rounded-xl transition">
+                        Kapat
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FIREBASE & UYGULAMA MANTIĞI -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getFirestore, doc, getDoc, setDoc } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+        // Firebase Yapılandırmanız
+        const firebaseConfig = {
+            apiKey: "AIzaSyC-sWC-odlWxP-048qhOVT8ESFkJditFvo",
+            authDomain: "onur-cb11d.firebaseapp.com",
+            projectId: "onur-cb11d",
+            storageBucket: "onur-cb11d.firebasestorage.app",
+            messagingSenderId: "520022014683",
+            appId: "1:520022014683:web:56b60ac04c68f725e06afe"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        const settingsDocRef = doc(db, "site_ayarlari", "genel");
+
+        // Varsayılan Veriler
+        let currentData = {
+            brandName: "ONUR OTO ÇEKİCİ",
+            phone: "0541 886 1301",
+            igName: "",
+            igUrl: "",
+            imgbbKey: "", // Buraya direkt kendi ImgBB API Key'inizi de yazabilirsiniz
+            heroBgImg: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=1600&q=80",
+            heroCardImg: "https://images.unsplash.com/photo-1615906655593-ad0386982a0f?auto=format&fit=crop&w=900&q=80",
+            gal1: "https://images.unsplash.com/photo-1562519819-016930ada31b?auto=format&fit=crop&w=800&q=80",
+            gal2: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=800&q=80",
+            gal3: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"
+        };
+
+        document.getElementById("year").textContent = new Date().getFullYear();
+
+        // Telefon numarasını uluslararası formata çevirme (0541... -> 90541...)
+        function formatPhoneForLinks(rawPhone) {
+            let digits = rawPhone.replace(/\D/g, "");
+            if (digits.startsWith("0")) digits = "9" + digits;
+            if (!digits.startsWith("90")) digits = "90" + digits;
+            return digits;
+        }
+
+        // Arayüzü Güncelle
+        function applyDataToUI(data) {
+            document.getElementById("brand-name").textContent = data.brandName;
+            document.getElementById("footer-brand").textContent = data.brandName;
+
+            const intlPhone = formatPhoneForLinks(data.phone);
+            const telHref = `tel:+${intlPhone}`;
+            const waBaseHref = `https://wa.me/${intlPhone}?text=${encodeURIComponent("Merhaba, oto çekici hizmetine ihtiyacım var. Konum paylaşabilirim.")}`;
+
+            document.getElementById("display-phone-top").textContent = data.phone;
+            document.getElementById("display-phone-hero").textContent = data.phone;
+            document.getElementById("display-phone-contact").textContent = data.phone;
+
+            document.getElementById("top-phone-link").href = telHref;
+            document.getElementById("nav-call-btn").href = telHref;
+            document.getElementById("hero-call-btn").href = telHref;
+            document.getElementById("contact-phone-link").href = telHref;
+            document.getElementById("float-call-btn").href = telHref;
+
+            document.getElementById("hero-wa-btn").href = waBaseHref;
+            document.getElementById("float-wa-btn").href = waBaseHref;
+
+            // Instagram Kontrolü (Varsa göster, yoksa gizle)
+            const hasIg = data.igUrl && data.igUrl.trim() !== "";
+            const topIg = document.getElementById("top-ig-link");
+            const contactIgBox = document.getElementById("contact-ig-box");
+            const footerIg = document.getElementById("footer-ig-link");
+
+            if (hasIg) {
+                topIg.classList.remove("hidden");
+                topIg.classList.add("flex");
+                topIg.href = data.igUrl;
+                document.getElementById("display-ig-name").textContent = data.igName || "Instagram";
+
+                contactIgBox.classList.remove("hidden");
+                contactIgBox.classList.add("flex");
+                document.getElementById("contact-ig-link").href = data.igUrl;
+                document.getElementById("display-ig-contact").textContent = data.igName || data.igUrl;
+
+                footerIg.classList.remove("hidden");
+                footerIg.classList.add("flex");
+                footerIg.href = data.igUrl;
+                document.getElementById("footer-ig-text").textContent = data.igName || "Instagram";
+            } else {
+                topIg.classList.add("hidden");
+                contactIgBox.classList.add("hidden");
+                footerIg.classList.add("hidden");
+            }
+
+            // Görseller
+            if (data.heroBgImg) document.getElementById("hero-bg-img").src = data.heroBgImg;
+            if (data.heroCardImg) document.getElementById("hero-card-img").src = data.heroCardImg;
+            if (data.gal1) document.getElementById("gallery-img-1").src = data.gal1;
+            if (data.gal2) document.getElementById("gallery-img-2").src = data.gal2;
+            if (data.gal3) document.getElementById("gallery-img-3").src = data.gal3;
+
+            // Admin inputlarını doldur
+            document.getElementById("admin-brand").value = data.brandName;
+            document.getElementById("admin-phone").value = data.phone;
+            document.getElementById("admin-ig-name").value = data.igName || "";
+            document.getElementById("admin-ig-url").value = data.igUrl || "";
+            document.getElementById("admin-imgbb-key").value = data.imgbbKey || "";
+
+            document.getElementById("url-hero-bg").value = data.heroBgImg;
+            document.getElementById("preview-hero-bg").src = data.heroBgImg;
+
+            document.getElementById("url-hero-card").value = data.heroCardImg;
+            document.getElementById("preview-hero-card").src = data.heroCardImg;
+
+            document.getElementById("url-gal-1").value = data.gal1;
+            document.getElementById("preview-gal-1").src = data.gal1;
+
+            document.getElementById("url-gal-2").value = data.gal2;
+            document.getElementById("preview-gal-2").src = data.gal2;
+
+            document.getElementById("url-gal-3").value = data.gal3;
+            document.getElementById("preview-gal-3").src = data.gal3;
+        }
+
+        // Firestore'dan Verileri Çek
+        async function loadSettings() {
+            applyDataToUI(currentData);
+            try {
+                const snap = await getDoc(settingsDocRef);
+                if (snap.exists()) {
+                    currentData = { ...currentData, ...snap.data() };
+                    applyDataToUI(currentData);
+                }
+            } catch (err) {
+                console.error("Veri çekme hatası:", err);
+            }
+        }
+
+        // Firestore'a Kaydet
+        window.saveSiteSettings = async function () {
+            const btn = document.getElementById("save-btn");
+            const status = document.getElementById("admin-status");
+            btn.disabled = true;
+            btn.textContent = "KAYDEDİLİYOR...";
+
+            const updatedData = {
+                brandName: document.getElementById("admin-brand").value.trim() || "ONUR OTO ÇEKİCİ",
+                phone: document.getElementById("admin-phone").value.trim() || "0541 886 1301",
+                igName: document.getElementById("admin-ig-name").value.trim(),
+                igUrl: document.getElementById("admin-ig-url").value.trim(),
+                imgbbKey: document.getElementById("admin-imgbb-key").value.trim(),
+                heroBgImg: document.getElementById("url-hero-bg").value.trim(),
+                heroCardImg: document.getElementById("url-hero-card").value.trim(),
+                gal1: document.getElementById("url-gal-1").value.trim(),
+                gal2: document.getElementById("url-gal-2").value.trim(),
+                gal3: document.getElementById("url-gal-3").value.trim()
+            };
+
+            try {
+                await setDoc(settingsDocRef, updatedData);
+                currentData = updatedData;
+                applyDataToUI(currentData);
+                status.textContent = "Başarıyla kaydedildi ve sitede güncellendi!";
+                setTimeout(() => { status.textContent = ""; }, 3000);
+            } catch (err) {
+                console.error(err);
+                status.textContent = "Hata oluştu! Firebase Firestore Rules ayarlarını kontrol edin.";
+            } finally {
+                btn.disabled = false;
+                btn.textContent = "DEĞİŞİKLİKLERİ KAYDET VE YAYINLA";
+            }
+        };
+
+        // ImgBB Fotoğraf Yükleme Fonksiyonu
+        window.uploadToImgBB = async function (fileInput, targetInputId, previewImgId) {
+            const file = fileInput.files[0];
+            if (!file) return;
+
+            const apiKey = document.getElementById("admin-imgbb-key").value.trim();
+            const status = document.getElementById("admin-status");
+
+            if (!apiKey) {
+                alert("Lütfen önce yukarıdaki alana ImgBB API Key bilginizi girin!");
+                fileInput.value = "";
+                return;
+            }
+
+            status.textContent = "Fotoğraf ImgBB'ye yükleniyor, lütfen bekleyin...";
+
+            const formData = new FormData();
+            formData.append("image", file);
+
+            try {
+                const res = await fetch(`https://api.imgbb.com/1/upload?key=${apiKey}`, {
+                    method: "POST",
+                    body: formData
+                });
+                const json = await res.json();
+
+                if (json.success) {
+                    const imageUrl = json.data.url;
+                    document.getElementById(targetInputId).value = imageUrl;
+                    document.getElementById(previewImgId).src = imageUrl;
+                    status.textContent = "Fotoğraf yüklendi! Değişikliklerin kalıcı olması için 'Kaydet' butonuna basın.";
+                } else {
+                    status.textContent = "ImgBB Yükleme Hatası: " + (json.error?.message || "Bilinmeyen hata");
+                }
+            } catch (e) {
+                status.textContent = "Bağlantı hatası oluştu.";
+            }
+        };
+
+        // Özel WhatsApp Formu Gönderimi
+        window.sendCustomWhatsApp = function () {
+            const name = document.getElementById("wa-customer-name").value.trim();
+            const car = document.getElementById("wa-car-info").value.trim();
+            const loc = document.getElementById("wa-location-text").value.trim();
+            const intlPhone = formatPhoneForLinks(currentData.phone);
+
+            let msg = `Merhaba ${currentData.brandName}, çekici talebim var.\n`;
+            if (name) msg += `Ad Soyad: ${name}\n`;
+            if (car) msg += `Araç Bilgisi: ${car}\n`;
+            if (loc) msg += `Konum/Bölge: ${loc}`;
+
+            window.open(`https://wa.me/${intlPhone}?text=${encodeURIComponent(msg)}`, "_blank");
+        };
+
+        // #deva Hash Kontrolü
+        function checkDevaHash() {
+            if (window.location.hash === "#deva") {
+                document.getElementById("deva-admin-modal").classList.remove("hidden");
+            }
+        }
+
+        window.closeAdminPanel = function () {
+            document.getElementById("deva-admin-modal").classList.add("hidden");
+            history.replaceState(null, null, " ");
+        };
+
+        window.addEventListener("hashchange", checkDevaHash);
+        window.addEventListener("DOMContentLoaded", () => {
+            loadSettings();
+            checkDevaHash();
+        });
+    </script>
+</body>
+</html>
